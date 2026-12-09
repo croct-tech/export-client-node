@@ -5,8 +5,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**session** | [**Session**](Session.md) |  | [default to undefined]
-**mergedSessions** | [**Array&lt;Session&gt;**](Session.md) | The list of sessions that have been merged, ordered from oldest to most recent. | [default to undefined]
+**session** | [**SessionSnapshot**](SessionSnapshot.md) |  | [default to undefined]
+**mergedSessions** | [**Array&lt;SessionSnapshot&gt;**](SessionSnapshot.md) | The list of sessions that have been merged, ordered from oldest to most recent. | [default to undefined]
 
 ## Example
 

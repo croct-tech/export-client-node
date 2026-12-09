@@ -7,13 +7,13 @@ The detailed information of a post.
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **postId** | **string** | The ID that uniquely identifies the post. | [default to undefined]
-**url** | **string** | The URL of the post page. | [optional] [default to undefined]
+**url** | **string** | The URL of the post page. | [default to undefined]
 **title** | **string** | The title of the post, non-empty. | [default to undefined]
-**tags** | **Array&lt;string&gt;** | The set of post tags. | [optional] [default to undefined]
-**categories** | **Array&lt;string&gt;** | The categories the post belongs to. | [optional] [default to undefined]
-**authors** | **Array&lt;string | null&gt;** | The authors of the post. | [optional] [default to undefined]
+**tags** | **Array&lt;string&gt;** | The set of post tags. | [default to undefined]
+**categories** | **Array&lt;string&gt;** | The categories the post belongs to. | [default to undefined]
+**authors** | **Array&lt;string | null&gt;** | The authors of the post. | [default to undefined]
 **publishTime** | **number** | The timestamp of the post publication, in milliseconds since epoch. | [default to undefined]
-**updateTime** | **number** | The timestamp of the post\&#39;s last update, in milliseconds since epoch. | [optional] [default to undefined]
+**updateTime** | **number** | The timestamp of the post\&#39;s last update, in milliseconds since epoch. | [default to undefined]
 
 ## Example
 

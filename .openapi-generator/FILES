@@ -2,6 +2,7 @@
 api.ts
 base.ts
 common.ts
+commonBase.ts
 configuration.ts
 docs/AddOperation.md
 docs/ApiProblem.md
@@ -16,8 +17,10 @@ docs/Campaign.md
 docs/CampaignDetected.md
 docs/Cart.md
 docs/CartAbandoned.md
+docs/CartChanges.md
 docs/CartItem.md
 docs/CartModified.md
+docs/CartSynced.md
 docs/CartViewed.md
 docs/CheckoutStarted.md
 docs/ClearOperation.md
@@ -48,6 +51,7 @@ docs/LocationDetected.md
 docs/LocationSource.md
 docs/MergeOperation.md
 docs/NothingChanged.md
+docs/NullableAtomicPatch.md
 docs/OperatingSystem.md
 docs/Order.md
 docs/OrderItem.md
@@ -63,6 +67,7 @@ docs/PostViewed.md
 docs/ProductAbandoned.md
 docs/ProductDetails.md
 docs/ProductOrdered.md
+docs/ProductQuantity.md
 docs/ProductViewed.md
 docs/QueryEvaluated.md
 docs/Region.md
@@ -72,6 +77,7 @@ docs/SessionAttributesChanged.md
 docs/SessionClosed.md
 docs/SessionMerged.md
 docs/SessionResponse.md
+docs/SessionSnapshot.md
 docs/SessionStarted.md
 docs/SessionStatistics.md
 docs/SessionWindow.md
@@ -104,4 +110,5 @@ docs/WebEvaluationContext.md
 git_push.sh
 index.ts
 package.json
+tsconfig.esm.json
 tsconfig.json

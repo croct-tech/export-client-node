@@ -6,7 +6,7 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **externalUserId** | **string** | The external ID of the user. | [default to undefined]
-**patch** | [**AtomicPatch**](AtomicPatch.md) |  | [optional] [default to undefined]
+**patch** | [**NullableAtomicPatch**](NullableAtomicPatch.md) |  | [optional] [default to undefined]
 
 ## Example
 

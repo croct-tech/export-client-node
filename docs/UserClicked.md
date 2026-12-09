@@ -6,7 +6,7 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **point** | [**Point**](Point.md) |  | [default to undefined]
-**surfaceSize** | [**Size**](Size.md) |  | [optional] [default to undefined]
+**surfaceSize** | [**Size**](Size.md) |  | [default to undefined]
 
 ## Example
 

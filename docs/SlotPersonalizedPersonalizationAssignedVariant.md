@@ -5,8 +5,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**experimentId** | **string** | The ID that uniquely identifies the experiment. | [optional] [default to undefined]
-**variantId** | **string** | The ID that uniquely identifies the variant. | [optional] [default to undefined]
+**experimentId** | **string** | The ID that uniquely identifies the experiment. | [default to undefined]
+**variantId** | **string** | The ID that uniquely identifies the variant. | [default to undefined]
 
 ## Example
 

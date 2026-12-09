@@ -33,6 +33,8 @@
 
 * `CART_MODIFIED` (value: `'cartModified'`)
 
+* `CART_SYNCED` (value: `'cartSynced'`)
+
 * `CHECKOUT_STARTED` (value: `'checkoutStarted'`)
 
 * `ORDER_PLACED` (value: `'orderPlaced'`)

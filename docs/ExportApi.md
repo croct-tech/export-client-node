@@ -83,13 +83,15 @@ let end: number; // (optional) (default to undefined)
 let pageSize: number; // (optional) (default to undefined)
 let cursor: string; // (optional) (default to undefined)
 let events: Array<EventType>; // (optional) (default to undefined)
+let sessionId: string; //Filter by one stored session UUID. (optional) (default to undefined)
 
 const { status, data } = await apiInstance.exportEvents(
     start,
     end,
     pageSize,
     cursor,
-    events
+    events,
+    sessionId
 );
 ```
 
@@ -102,6 +104,7 @@ const { status, data } = await apiInstance.exportEvents(
 | **pageSize** | [**number**] |  | (optional) defaults to undefined|
 | **cursor** | [**string**] |  | (optional) defaults to undefined|
 | **events** | **Array&lt;EventType&gt;** |  | (optional) defaults to undefined|
+| **sessionId** | [**string**] | Filter by one stored session UUID. | (optional) defaults to undefined|
 
 
 ### Return type

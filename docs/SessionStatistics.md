@@ -6,9 +6,9 @@ The aggregated statistics of the session.
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**pageViews** | **number** | The total number of page views. | [optional] [default to undefined]
-**tabViews** | **number** | The total number of tab views. | [optional] [default to undefined]
-**orders** | **number** | The total number of orders placed. | [optional] [default to undefined]
+**pageViews** | **number** | The total number of page views. | [default to undefined]
+**tabViews** | **number** | The total number of tab views. | [default to undefined]
+**orders** | **number** | The total number of orders placed. | [default to undefined]
 
 ## Example
 

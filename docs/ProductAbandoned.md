@@ -5,8 +5,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**cartItem** | [**CartItem**](CartItem.md) |  | [default to undefined]
-**cart** | [**Cart**](Cart.md) |  | [default to undefined]
+**cartItem** | [**CartItem**](CartItem.md) |  | [optional] [default to undefined]
+**cart** | [**Cart**](Cart.md) |  | [optional] [default to undefined]
 
 ## Example
 

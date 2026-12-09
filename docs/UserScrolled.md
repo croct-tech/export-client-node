@@ -5,10 +5,10 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**start** | [**Point**](Point.md) |  | [optional] [default to undefined]
+**start** | [**Point**](Point.md) |  | [default to undefined]
 **end** | [**Point**](Point.md) |  | [default to undefined]
-**surfaceSize** | [**Size**](Size.md) |  | [optional] [default to undefined]
-**viewportSize** | [**Size**](Size.md) |  | [optional] [default to undefined]
+**surfaceSize** | [**Size**](Size.md) |  | [default to undefined]
+**viewportSize** | [**Size**](Size.md) |  | [default to undefined]
 
 ## Example
 

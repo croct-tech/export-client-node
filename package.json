@@ -1,6 +1,6 @@
 {
   "name": "@croct/export",
-  "version": "0.9.0",
+  "version": "0.10.0",
   "description": "Node.js client for the Croct Export API.",
   "author": {
     "name": "Croct",
@@ -21,8 +21,10 @@
   "license": "MIT",
   "main": "./dist/index.js",
   "typings": "./dist/index.d.ts",
+  "module": "./dist/esm/index.js",
+  "sideEffects": false,
   "scripts": {
-    "build": "tsc",
+    "build": "tsc && tsc -p tsconfig.esm.json",
     "prepare": "npm run build"
   },
   "dependencies": {

@@ -5,7 +5,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**session** | [**Session**](Session.md) |  | [default to undefined]
+**session** | [**SessionSnapshot**](SessionSnapshot.md) |  | [default to undefined]
 
 ## Example
 

@@ -8,6 +8,8 @@ Name | Type | Description | Notes
 **eventId** | **string** | The unique identifier of the event. | [default to undefined]
 **sessionId** | **string** | The ID of the session assigned to the event. | [default to undefined]
 **userId** | **string** | The internal ID of the user who originated the event. | [default to undefined]
+**clientId** | **string** | The client ID assigned to the event. | [default to undefined]
+**visitorId** | **string** | The visitor ID assigned to the event. | [default to undefined]
 **timestamp** | **number** | The timestamp when the event was tracked, in milliseconds since epoch. | [default to undefined]
 **systemTimestamp** | **number** | The timestamp when the event was ingested by the system, in milliseconds since epoch. | [default to undefined]
 **context** | [**EventContext**](EventContext.md) |  | [default to undefined]
@@ -22,6 +24,8 @@ const instance: Event = {
     eventId,
     sessionId,
     userId,
+    clientId,
+    visitorId,
     timestamp,
     systemTimestamp,
     context,

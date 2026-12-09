@@ -5,7 +5,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**audiences** | [**Array&lt;Audience&gt;**](Audience.md) |  | [optional] [default to undefined]
+**audiences** | [**Array&lt;Audience&gt;**](Audience.md) |  | [default to undefined]
 
 ## Example
 

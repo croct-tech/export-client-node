@@ -5,7 +5,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**link** | **string** | The URI of the link. For example, \&quot;https://croct.com/blog/awesome-post\&quot;. | [optional] [default to undefined]
+**link** | **string** | The URI of the link. For example, \&quot;https://croct.com/blog/awesome-post\&quot;. | [default to undefined]
 
 ## Example
 

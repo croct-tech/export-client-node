@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 **region** | [**Region**](Region.md) |  | [default to undefined]
 **city** | **string** | The name of the incorporated city or town political entity. For example, \&quot;Sao Paulo\&quot;. | [default to undefined]
 **district** | **string** | An administrative division smaller than a city and larger than a neighborhood. For example, the district of Manhattan in New York. | [default to undefined]
-**timeZone** | **string** | The time-zone ID as defined in IANA Time Zone Database. For example, \&quot;America/New_York\&quot;. | [default to undefined]
+**timeZone** | **string** | The time-zone ID as defined in IANA Time Zone Database. For example, \&quot;America/New_York\&quot;. | [optional] [default to undefined]
 **coordinates** | [**GeoPoint**](GeoPoint.md) |  | [default to undefined]
 **currency** | [**Currency**](Currency.md) |  | [optional] [default to undefined]
 **phoneCode** | **string** | The international dialing code for this location. For example, \&#39;+1\&#39; or \&#39;+55\&#39;. | [optional] [default to undefined]

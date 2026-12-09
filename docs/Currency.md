@@ -6,8 +6,8 @@ The official currency used in the location.
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**name** | **string** | The common name of the currency. For example, \&#39;US Dollar\&#39;. | [optional] [default to undefined]
-**code** | **string** | The currency code. For example, USD. | [optional] [default to undefined]
+**name** | **string** | The common name of the currency. For example, \&#39;US Dollar\&#39;. | [default to undefined]
+**code** | **string** | The currency code. For example, USD. | [default to undefined]
 
 ## Example
 

@@ -5,11 +5,11 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**name** | **string** | The product promotion or strategic campaign. For example, \&quot;super_promo\&quot;. | [optional] [default to undefined]
-**source** | **string** | The advertiser that sent traffic to the application. For example, \&quot;newsletter4\&quot;. | [optional] [default to undefined]
-**medium** | **string** | The advertising or marketing medium. For example, \&quot;email\&quot;. | [optional] [default to undefined]
-**content** | **string** | The specific content item related the campaign. For example, \&quot;Buy now!\&quot;. | [optional] [default to undefined]
-**term** | **string** | The search keywords. Foe example, \&quot;web personalization\&quot; | [optional] [default to undefined]
+**name** | **string** | The product promotion or strategic campaign. For example, \&quot;super_promo\&quot;. | [default to undefined]
+**source** | **string** | The advertiser that sent traffic to the application. For example, \&quot;newsletter4\&quot;. | [default to undefined]
+**medium** | **string** | The advertising or marketing medium. For example, \&quot;email\&quot;. | [default to undefined]
+**content** | **string** | The specific content item related the campaign. For example, \&quot;Buy now!\&quot;. | [default to undefined]
+**term** | **string** | The search keywords. Foe example, \&quot;web personalization\&quot; | [default to undefined]
 
 ## Example
 

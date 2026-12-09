@@ -6,8 +6,8 @@ The time window covering the first and last event of the session.
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**start** | **number** |  | [optional] [default to undefined]
-**end** | **number** |  | [optional] [default to undefined]
+**start** | **number** |  | [default to undefined]
+**end** | **number** |  | [default to undefined]
 
 ## Example
 
